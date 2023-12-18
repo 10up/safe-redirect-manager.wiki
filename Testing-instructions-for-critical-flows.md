@@ -9,7 +9,7 @@ Activate the plugin on the test site
 3. Check that the relevant plugin information appears, i.e. Descriptions ,Version and Support links.
 
 
-Expected Result:
+**Expected Result:**
 
 The plugin should activate with no errors and the Site Kit module should appear at the top of the plugins page
 
@@ -25,5 +25,5 @@ Verify the user can access the Redirect Manager from the tools.
 2. Go to Tools
 3. Click on Safe Redirect Manager
 
-Expected Result:
+**Expected Result:**
 User can access the Redirect Manager module from Tools.
