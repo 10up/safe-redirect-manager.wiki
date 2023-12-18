@@ -65,4 +65,44 @@ The rule should be created successfully with the "Redirect rule published" messa
 
 ---
 
+### Validate the redirection rule with different HTTP Status Code
+
+**Test Steps**
+
+Select the different HTTP Status Code and check the behavior of the redirection.
+
+1. Login with admin
+2. Go to Tools
+3. Click on Safe Redirect Manager
+4. Click on the Create/Edit Redirect Rule Button.
+5. Enter a valid URL in the Redirect From and Redirect To fields.
+6. Select HTTP Status Code
+7. Click on Update
+
+**Expected Result:**
+
+The HTTP Status Code configured by the admin, users should be redirected to the correct page.
+
+---
+
+### Default max number of redirections
+
+Verify that by default the plugin only allows at most 1000 redirects.
+
+1. Login with admin
+2. Go to Tools
+3. Click on Safe Redirect Manager
+4. Click on create Redirect Rule Button.
+5. Enter a valid URL in the Redirect From and Redirect To fields.
+6. Select HTTP Status Code.
+7. Click on publish.
+8. Repeat the same steps and create 1001 rules
+
+**Expected Result:**
+
+There is a limit of 250 redirection rules that the user can use.
+
+---
+
+
 
