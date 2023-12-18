@@ -119,7 +119,7 @@ Verify the edit redirection rules and update the fields
 
 **Expected Result:**
 
-Data should be updated with "Redirect rule updated." with a success message.
+Data should be updated with "Redirect rule updated." success message.
 
 <details>
   <summary>Screenshot</summary>
