@@ -89,6 +89,8 @@ The HTTP Status Code configured by the admin, users should be redirected to the 
 
 Verify that by default the plugin only allows at most 1000 redirects.
 
+**Test Steps**
+
 1. Login with admin
 2. Go to Tools
 3. Click on Safe Redirect Manager
@@ -104,5 +106,24 @@ There is a limit of 250 redirection rules that the user can use.
 
 ---
 
+### Edit redirection rules
 
+Verify the edit redirection rules and update the fields
 
+**Test Steps**
+
+1. Login with admin
+2. Go to Tools
+3. Click on the redirect rule
+4. Update the fields and click on Update
+
+**Expected Result:**
+
+Data should be updated with "Redirect rule updated." with a success message.
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/10up/safe-redirect-manager/assets/67687255/9f6c11ed-42eb-4bb1-925a-74581fefd26b)
+
+</details>
