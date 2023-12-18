@@ -127,3 +127,21 @@ Data should be updated with "Redirect rule updated." success message.
 ![image](https://github.com/10up/safe-redirect-manager/assets/67687255/9f6c11ed-42eb-4bb1-925a-74581fefd26b)
 
 </details>
+
+---
+
+### Delete redirection rules
+
+**Test Steps**
+
+1. Login with admin
+2. Go to Tools
+3. Hover over the redirect rule
+4. Click on Trash
+
+**Expected Result:**
+
+Redirect rule should be deleted with "Redirect rule deleted." success message.
+
+![image](https://github.com/10up/safe-redirect-manager/assets/67687255/c87a255a-abe5-4dfe-8af4-390c7adbd75c)
+
