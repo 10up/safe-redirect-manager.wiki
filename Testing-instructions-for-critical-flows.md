@@ -13,7 +13,7 @@ The plugin should activate with no errors and the Site Kit module should appear 
 
 ---
 
-**Navigate to safe redirect manager**
+### Navigate to safe redirect manager
 
 Verify the user can access the Redirect Manager from the tools.
 
