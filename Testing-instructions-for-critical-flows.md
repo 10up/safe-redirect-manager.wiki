@@ -55,6 +55,14 @@ Users can access the Redirect Manager module from Tools.
 
 The rule should be created successfully with the "Redirect rule published" message.
 
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/10up/safe-redirect-manager/assets/67687255/46a947fe-bc0c-489b-888b-a905417ee238)
+![image](https://github.com/10up/safe-redirect-manager/assets/67687255/4f42c4bc-eff0-4f29-a0ad-8e42f64a2108)
+
+</details>
+
 ---
 
 
