@@ -1,6 +1,4 @@
-Activate the plugin
-Activate the plugin on the test site
-
+**Can activate the plugin without any error**
 
 **Test steps:**
 
