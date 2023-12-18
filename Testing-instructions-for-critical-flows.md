@@ -25,7 +25,7 @@ Verify the user can access the Redirect Manager from the tools.
 
 **Expected Result:**
 
-User can access the Redirect Manager module from Tools.
+Users can access the Redirect Manager module from Tools.
 
 <details>
   <summary>Screenshot</summary>
@@ -33,3 +33,28 @@ User can access the Redirect Manager module from Tools.
 ![image](https://github.com/10up/safe-redirect-manager/assets/67687255/d4cfb201-07b0-42f7-9bbd-b91d1513dc68)
 
 </details>
+
+---
+
+### Create a Redirect rule
+
+**Test Steps**
+
+1. Login with admin
+2. Go to Tools
+3. Click on Safe Redirect Manager
+4. Click on the Create Redirect Rule Button.
+5. Enter a valid URL in the Redirect From and Redirect To fields.
+6. Select HTTP Status Code.
+7. Enter message 
+8. Redirect Protocol 
+9. Enter Notes
+10. Click on Publish.
+
+**Expected Result:**
+
+The rule should be created successfully with the "Redirect rule published" message.
+
+---
+
+
