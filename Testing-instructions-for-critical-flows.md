@@ -2,15 +2,15 @@
 
 **Test steps:**
 
-1. Go to Plugins > Installed Plugins
-2. Click on the activate link under the Safe Redirect Manager
-3. Check that the relevant plugin information appears, i.e. Descriptions ,Version and Support links.
+1. Download the [plugin](https://wordpress.org/plugins/safe-redirect-manager/) 
+2. Go to Plugins > Installed Plugins
+3. Click on the activate link under the Safe Redirect Manager
+4. Check that the relevant plugin information appears, i.e. Descriptions ,Version and Support links.
 
 
 **Expected Result:**
 
-The plugin should activate with no errors and the Site Kit module should appear at the top of the plugins page
-
+The plugin should activate without any error
 ---
 
 ### Navigate to safe redirect manager
