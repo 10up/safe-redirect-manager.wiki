@@ -11,6 +11,7 @@
 **Expected Result:**
 
 The plugin should activate without any error
+
 ---
 
 ### Navigate to safe redirect manager
