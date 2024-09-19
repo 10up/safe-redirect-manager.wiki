@@ -103,7 +103,7 @@ Verify that by default the plugin only allows at most 1000 redirects.
 
 **Expected Result:**
 
-plugin should show error on settings page like this and 1001 redirect rule won’t work until we increase the limit by using srm_max_redirects filter
+Repeat the same steps for creating more than 1000 redirect url or Import redirect rules CSV file using WP-CLI command. You can find information on CLI commands[ here](https://github.com/10up/safe-redirect-manager?tab=readme-ov-file#cli-commands)
 
 ![image](https://github.com/user-attachments/assets/5b99248d-e325-4cd7-a864-e84b699fb628)
 
