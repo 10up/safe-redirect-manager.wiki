@@ -99,11 +99,13 @@ Verify that by default the plugin only allows at most 1000 redirects.
 5. Enter a valid URL in the Redirect From and Redirect To fields.
 6. Select HTTP Status Code.
 7. Click on publish.
-8. Repeat the same steps and create 1001 rules
+8. Repeat the same steps and Imports redirects from a CSV file. [Example here](https://github.com/10up/safe-redirect-manager?tab=readme-ov-file#cli-commands)
 
 **Expected Result:**
 
-There is a limit of 250 redirection rules that the user can use.
+plugin should show error on settings page like this and 1001 redirect rule won’t work until we increase the limit by using srm_max_redirects filter
+
+![image](https://github.com/user-attachments/assets/5b99248d-e325-4cd7-a864-e84b699fb628)
 
 ---
 
